@@ -145,9 +145,9 @@
       "close_price": null,
       "pnl_pct": null,
       "pnl_eur": null,
-      "current_price": 98.68,
-      "unrealized_pct": 24.52,
-      "unrealized_eur": 252.59
+      "current_price": 98.95,
+      "unrealized_pct": 24.86,
+      "unrealized_eur": 256.09
     },
     {
       "ticker": "NEE",
@@ -1265,5 +1265,5 @@
       "unrealized_eur": 21.03
     }
   ],
-  "unrealized_pnl": 927.55
+  "unrealized_pnl": 931.05
 }
