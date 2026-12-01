@@ -19,9 +19,9 @@
       "close_price": null,
       "pnl_pct": null,
       "pnl_eur": null,
-      "current_price": 260.96,
-      "unrealized_pct": 24.86,
-      "unrealized_eur": 176.55
+      "current_price": 256.98,
+      "unrealized_pct": 22.95,
+      "unrealized_eur": 163.02
     },
     {
       "ticker": "TMO",
@@ -40,9 +40,9 @@
       "close_price": null,
       "pnl_pct": null,
       "pnl_eur": null,
-      "current_price": 687.9,
-      "unrealized_pct": 20.68,
-      "unrealized_eur": 158.49
+      "current_price": 685.14,
+      "unrealized_pct": 20.2,
+      "unrealized_eur": 154.78
     },
     {
       "ticker": "GILD",
@@ -61,9 +61,9 @@
       "close_price": null,
       "pnl_pct": null,
       "pnl_eur": null,
-      "current_price": 175.06,
-      "unrealized_pct": 27.96,
-      "unrealized_eur": 252.5
+      "current_price": 173.9,
+      "unrealized_pct": 27.11,
+      "unrealized_eur": 244.84
     },
     {
       "ticker": "DHR",
@@ -82,9 +82,9 @@
       "close_price": null,
       "pnl_pct": null,
       "pnl_eur": null,
-      "current_price": 228.79,
-      "unrealized_pct": 7.59,
-      "unrealized_eur": 59.41
+      "current_price": 229.02,
+      "unrealized_pct": 7.71,
+      "unrealized_eur": 60.27
     },
     {
       "ticker": "SPOT",
@@ -103,9 +103,9 @@
       "close_price": null,
       "pnl_pct": null,
       "pnl_eur": null,
-      "current_price": 622.73,
-      "unrealized_pct": 17.5,
-      "unrealized_eur": 100.59
+      "current_price": 628.18,
+      "unrealized_pct": 18.53,
+      "unrealized_eur": 106.5
     },
     {
       "ticker": "SPGI",
@@ -124,9 +124,9 @@
       "close_price": null,
       "pnl_pct": null,
       "pnl_eur": null,
-      "current_price": 461.84,
-      "unrealized_pct": 2.82,
-      "unrealized_eur": 24.05
+      "current_price": 464.79,
+      "unrealized_pct": 3.48,
+      "unrealized_eur": 29.65
     },
     {
       "ticker": "SAN.PA",
@@ -137,17 +137,17 @@
       "size_eur": 1030.23,
       "atr_entry": 3.87,
       "initial_sl": 71.51,
-      "max_high_since_entry": 99.9800033569336,
-      "chandelier_stop": 92.2400033569336,
+      "max_high_since_entry": 100.27999877929688,
+      "chandelier_stop": 92.53999877929688,
       "setup": "MACD bullish, RSI 59.7, price above SMA20/50, healthcare sector robust in Europe",
       "entry_date": "2026-11-02",
       "close_date": null,
       "close_price": null,
       "pnl_pct": null,
       "pnl_eur": null,
-      "current_price": 99.95,
-      "unrealized_pct": 26.12,
-      "unrealized_eur": 269.09
+      "current_price": 99.84,
+      "unrealized_pct": 25.98,
+      "unrealized_eur": 267.66
     },
     {
       "ticker": "NEE",
@@ -166,9 +166,9 @@
       "close_price": null,
       "pnl_pct": null,
       "pnl_eur": null,
-      "current_price": 84.96,
-      "unrealized_pct": -1.52,
-      "unrealized_eur": -17.56
+      "current_price": 84.82,
+      "unrealized_pct": -1.67,
+      "unrealized_eur": -19.37
     },
     {
       "ticker": "EOG",
@@ -187,9 +187,9 @@
       "close_price": null,
       "pnl_pct": null,
       "pnl_eur": null,
-      "current_price": 151.48,
-      "unrealized_pct": -3.67,
-      "unrealized_eur": -29.13
+      "current_price": 153.11,
+      "unrealized_pct": -2.63,
+      "unrealized_eur": -20.9
     },
     {
       "ticker": "XOM",
@@ -208,9 +208,9 @@
       "close_price": null,
       "pnl_pct": null,
       "pnl_eur": null,
-      "current_price": 161.45,
-      "unrealized_pct": -5.82,
-      "unrealized_eur": -49.81
+      "current_price": 162.32,
+      "unrealized_pct": -5.31,
+      "unrealized_eur": -45.46
     },
     {
       "ticker": "HD",
@@ -229,9 +229,9 @@
       "close_price": null,
       "pnl_pct": null,
       "pnl_eur": null,
-      "current_price": 355.97,
-      "unrealized_pct": -1.12,
-      "unrealized_eur": -10.19
+      "current_price": 354.91,
+      "unrealized_pct": -1.41,
+      "unrealized_eur": -12.87
     },
     {
       "ticker": "ABT",
@@ -250,9 +250,9 @@
       "close_price": null,
       "pnl_pct": null,
       "pnl_eur": null,
-      "current_price": 106.19,
-      "unrealized_pct": -1.93,
-      "unrealized_eur": -16.4
+      "current_price": 105.56,
+      "unrealized_pct": -2.52,
+      "unrealized_eur": -21.38
     },
     {
       "ticker": "TSLA",
@@ -263,17 +263,17 @@
       "size_eur": 517.73,
       "atr_entry": 38.63,
       "initial_sl": 316.1,
-      "max_high_since_entry": 417.0,
-      "chandelier_stop": 339.74,
+      "max_high_since_entry": 421.07000732421875,
+      "chandelier_stop": 343.81000732421876,
       "setup": "Auto/Tech con forte slancio settimanale, MACD incrocio rialzista, prezzo sopra SMA",
       "entry_date": "2026-11-30",
       "close_date": null,
       "close_price": null,
       "pnl_pct": null,
       "pnl_eur": null,
-      "current_price": 413.46,
-      "unrealized_pct": 5.11,
-      "unrealized_eur": 26.46
+      "current_price": 418.12,
+      "unrealized_pct": 6.29,
+      "unrealized_eur": 32.59
     }
   ],
   "closed": [
@@ -1265,5 +1265,5 @@
       "unrealized_eur": 21.03
     }
   ],
-  "unrealized_pnl": 944.05
+  "unrealized_pnl": 939.33
 }
