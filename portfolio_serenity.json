@@ -41,6 +41,66 @@
       "current_price": 11.89,
       "unrealized_pct": -10.94,
       "unrealized_eur": -49.64
+    },
+    {
+      "ticker": "AMBA",
+      "status": "pending",
+      "signal_date": "2026-11-25",
+      "entry_ref": 38.2400016784668,
+      "atr_entry": 5.035000119890485,
+      "shares": 13,
+      "size_eur": 497.12002182006836,
+      "initial_sl": 28.170001438685826,
+      "entry_price": null,
+      "entry_date": null,
+      "deadline": null,
+      "close_date": null,
+      "close_price": null,
+      "pnl_pct": null,
+      "pnl_eur": null,
+      "current_price": null,
+      "unrealized_pct": null,
+      "unrealized_eur": null
+    },
+    {
+      "ticker": "DELL",
+      "status": "pending",
+      "signal_date": "2026-11-25",
+      "entry_ref": 353.010009765625,
+      "atr_entry": 37.133571079799104,
+      "shares": 1,
+      "size_eur": 353.010009765625,
+      "initial_sl": 278.7428676060268,
+      "entry_price": null,
+      "entry_date": null,
+      "deadline": null,
+      "close_date": null,
+      "close_price": null,
+      "pnl_pct": null,
+      "pnl_eur": null,
+      "current_price": null,
+      "unrealized_pct": null,
+      "unrealized_eur": null
+    },
+    {
+      "ticker": "HPE",
+      "status": "pending",
+      "signal_date": "2026-11-25",
+      "entry_ref": 46.66999816894531,
+      "atr_entry": 3.9662859780447826,
+      "shares": 10,
+      "size_eur": 466.6999816894531,
+      "initial_sl": 38.737426212855745,
+      "entry_price": null,
+      "entry_date": null,
+      "deadline": null,
+      "close_date": null,
+      "close_price": null,
+      "pnl_pct": null,
+      "pnl_eur": null,
+      "current_price": null,
+      "unrealized_pct": null,
+      "unrealized_eur": null
     }
   ],
   "closed": [
@@ -738,6 +798,6 @@
       "close_reason": "stop_loss"
     }
   ],
-  "last_signal_date": "2026-11-17",
+  "last_signal_date": "2026-11-25",
   "unrealized_pnl": -30.32
 }

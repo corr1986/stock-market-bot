@@ -4739,5 +4739,25 @@
  "ORCL:2124315829202493468": {
   "stance": "bullish",
   "conviction": 3
+ },
+ "AMBA:2125591613426848145": {
+  "stance": "bullish",
+  "conviction": 4
+ },
+ "DELL:2125591613426848145": {
+  "stance": "bullish",
+  "conviction": 4
+ },
+ "HPE:2125591613426848145": {
+  "stance": "bullish",
+  "conviction": 4
+ },
+ "AIXA:2126189347481538755": {
+  "stance": "bullish",
+  "conviction": 3
+ },
+ "PANW:2126406828980686901": {
+  "stance": "neutral",
+  "conviction": 2
  }
 }
