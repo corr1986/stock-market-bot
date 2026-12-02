@@ -13,9 +13,9 @@
       "atr": 19.63,
       "trade_eur": 500.0,
       "status": "active",
-      "current_price": 450.3,
-      "unrealized_pct": 17.9,
-      "unrealized_eur": 89.48
+      "current_price": 450.9,
+      "unrealized_pct": 18.05,
+      "unrealized_eur": 90.26
     },
     {
       "id": "AFL_2026-06-08",
@@ -238,9 +238,9 @@
       "atr": 212.98,
       "trade_eur": 500.0,
       "status": "active",
-      "current_price": 3787.93,
-      "unrealized_pct": 10.47,
-      "unrealized_eur": 52.34
+      "current_price": 3789.5,
+      "unrealized_pct": 10.51,
+      "unrealized_eur": 52.57
     },
     {
       "id": "META_2026-09-14",
@@ -478,9 +478,9 @@
       "atr": 4.58,
       "trade_eur": 500.0,
       "status": "active",
-      "current_price": 81.22,
-      "unrealized_pct": -1.5,
-      "unrealized_eur": -7.52
+      "current_price": 81.36,
+      "unrealized_pct": -1.33,
+      "unrealized_eur": -6.67
     },
     {
       "id": "TTWO_2026-11-30",
@@ -1109,5 +1109,5 @@
       "days_held": 43
     }
   ],
-  "unrealized_pnl": 617.92
+  "unrealized_pnl": 619.78
 }
