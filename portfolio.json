@@ -28,9 +28,9 @@
       "atr": 4.76,
       "trade_eur": 500.0,
       "status": "active",
-      "current_price": 125.48,
-      "unrealized_pct": 6.96,
-      "unrealized_eur": 34.78
+      "current_price": 125.42,
+      "unrealized_pct": 6.9,
+      "unrealized_eur": 34.52
     },
     {
       "id": "DXCM_2026-06-15",
@@ -43,9 +43,9 @@
       "atr": 5.42,
       "trade_eur": 500.0,
       "status": "active",
-      "current_price": 85.84,
-      "unrealized_pct": 13.39,
-      "unrealized_eur": 66.97
+      "current_price": 85.67,
+      "unrealized_pct": 13.17,
+      "unrealized_eur": 65.85
     },
     {
       "id": "PGR_2026-06-29",
@@ -58,9 +58,9 @@
       "atr": 11.25,
       "trade_eur": 500.0,
       "status": "active",
-      "current_price": 230.02,
-      "unrealized_pct": 3.94,
-      "unrealized_eur": 19.69
+      "current_price": 229.3,
+      "unrealized_pct": 3.61,
+      "unrealized_eur": 18.05
     },
     {
       "id": "BLK_2026-07-20",
@@ -73,9 +73,9 @@
       "atr": 63.12,
       "trade_eur": 500.0,
       "status": "active",
-      "current_price": 1173.66,
-      "unrealized_pct": 9.61,
-      "unrealized_eur": 48.06
+      "current_price": 1176.84,
+      "unrealized_pct": 9.91,
+      "unrealized_eur": 49.55
     },
     {
       "id": "PYPL_2026-07-20",
@@ -88,9 +88,9 @@
       "atr": 4.05,
       "trade_eur": 500.0,
       "status": "active",
-      "current_price": 60.28,
-      "unrealized_pct": 6.71,
-      "unrealized_eur": 33.55
+      "current_price": 60.33,
+      "unrealized_pct": 6.79,
+      "unrealized_eur": 33.94
     },
     {
       "id": "EMR_2026-07-27",
@@ -103,9 +103,9 @@
       "atr": 9.54,
       "trade_eur": 500.0,
       "status": "active",
-      "current_price": 169.42,
-      "unrealized_pct": 14.01,
-      "unrealized_eur": 70.06
+      "current_price": 169.9,
+      "unrealized_pct": 14.33,
+      "unrealized_eur": 71.67
     },
     {
       "id": "MSFT_2026-08-03",
@@ -118,9 +118,9 @@
       "atr": 32.6,
       "trade_eur": 500.0,
       "status": "active",
-      "current_price": 471.81,
-      "unrealized_pct": -0.96,
-      "unrealized_eur": -4.81
+      "current_price": 475.04,
+      "unrealized_pct": -0.28,
+      "unrealized_eur": -1.42
     },
     {
       "id": "RACE_2026-08-03",
@@ -133,9 +133,9 @@
       "atr": 24.49,
       "trade_eur": 500.0,
       "status": "active",
-      "current_price": 400.64,
-      "unrealized_pct": -1.01,
-      "unrealized_eur": -5.04
+      "current_price": 401.4,
+      "unrealized_pct": -0.82,
+      "unrealized_eur": -4.1
     },
     {
       "id": "MDLZ_2026-08-03",
@@ -148,9 +148,9 @@
       "atr": 3.26,
       "trade_eur": 500.0,
       "status": "active",
-      "current_price": 67.22,
-      "unrealized_pct": 6.11,
-      "unrealized_eur": 30.57
+      "current_price": 67.24,
+      "unrealized_pct": 6.13,
+      "unrealized_eur": 30.65
     },
     {
       "id": "SHOP_2026-08-10",
@@ -163,9 +163,9 @@
       "atr": 16.85,
       "trade_eur": 500.0,
       "status": "active",
-      "current_price": 141.7,
-      "unrealized_pct": -5.81,
-      "unrealized_eur": -29.03
+      "current_price": 142.42,
+      "unrealized_pct": -5.33,
+      "unrealized_eur": -26.64
     },
     {
       "id": "CVX_2026-08-17",
@@ -178,9 +178,9 @@
       "atr": 10.59,
       "trade_eur": 500.0,
       "status": "active",
-      "current_price": 216.88,
-      "unrealized_pct": 8.05,
-      "unrealized_eur": 40.24
+      "current_price": 216.64,
+      "unrealized_pct": 7.93,
+      "unrealized_eur": 39.64
     },
     {
       "id": "COP_2026-08-17",
@@ -193,9 +193,9 @@
       "atr": 7.72,
       "trade_eur": 500.0,
       "status": "active",
-      "current_price": 141.82,
-      "unrealized_pct": 12.42,
-      "unrealized_eur": 62.09
+      "current_price": 141.39,
+      "unrealized_pct": 12.08,
+      "unrealized_eur": 60.4
     },
     {
       "id": "DE_2026-08-24",
@@ -208,9 +208,9 @@
       "atr": 41.41,
       "trade_eur": 500.0,
       "status": "active",
-      "current_price": 647.16,
-      "unrealized_pct": -0.9,
-      "unrealized_eur": -4.5
+      "current_price": 648.79,
+      "unrealized_pct": -0.65,
+      "unrealized_eur": -3.25
     },
     {
       "id": "ECL_2026-08-24",
@@ -223,9 +223,9 @@
       "atr": 13.34,
       "trade_eur": 500.0,
       "status": "active",
-      "current_price": 311.22,
-      "unrealized_pct": 9.56,
-      "unrealized_eur": 47.81
+      "current_price": 311.17,
+      "unrealized_pct": 9.54,
+      "unrealized_eur": 47.72
     },
     {
       "id": "SHEL.L_2026-09-07",
@@ -253,9 +253,9 @@
       "atr": 54.1,
       "trade_eur": 500.0,
       "status": "active",
-      "current_price": 643.89,
-      "unrealized_pct": -2.09,
-      "unrealized_eur": -10.44
+      "current_price": 644.68,
+      "unrealized_pct": -1.97,
+      "unrealized_eur": -9.83
     },
     {
       "id": "DHR_2026-09-21",
@@ -268,9 +268,9 @@
       "atr": 13.54,
       "trade_eur": 500.0,
       "status": "active",
-      "current_price": 229.59,
-      "unrealized_pct": 8.28,
-      "unrealized_eur": 41.41
+      "current_price": 229.77,
+      "unrealized_pct": 8.37,
+      "unrealized_eur": 41.83
     },
     {
       "id": "MDT_2026-10-12",
@@ -283,9 +283,9 @@
       "atr": 4.44,
       "trade_eur": 500.0,
       "status": "active",
-      "current_price": 94.0,
-      "unrealized_pct": 3.58,
-      "unrealized_eur": 17.88
+      "current_price": 93.82,
+      "unrealized_pct": 3.37,
+      "unrealized_eur": 16.86
     },
     {
       "id": "AMT_2026-10-12",
@@ -298,9 +298,9 @@
       "atr": 10.34,
       "trade_eur": 500.0,
       "status": "active",
-      "current_price": 182.71,
-      "unrealized_pct": 0.25,
-      "unrealized_eur": 1.26
+      "current_price": 182.4,
+      "unrealized_pct": 0.08,
+      "unrealized_eur": 0.41
     },
     {
       "id": "SPOT_2026-10-26",
@@ -313,9 +313,9 @@
       "atr": 47.44,
       "trade_eur": 500.0,
       "status": "active",
-      "current_price": 633.38,
-      "unrealized_pct": 9.16,
-      "unrealized_eur": 45.81
+      "current_price": 634.47,
+      "unrealized_pct": 9.35,
+      "unrealized_eur": 46.75
     },
     {
       "id": "LMT_2026-10-26",
@@ -328,9 +328,9 @@
       "atr": 34.2,
       "trade_eur": 500.0,
       "status": "active",
-      "current_price": 606.6,
-      "unrealized_pct": -1.1,
-      "unrealized_eur": -5.51
+      "current_price": 606.85,
+      "unrealized_pct": -1.06,
+      "unrealized_eur": -5.31
     },
     {
       "id": "CCI_2026-10-26",
@@ -343,9 +343,9 @@
       "atr": 6.27,
       "trade_eur": 500.0,
       "status": "active",
-      "current_price": 83.94,
-      "unrealized_pct": -2.39,
-      "unrealized_eur": -11.95
+      "current_price": 83.79,
+      "unrealized_pct": -2.57,
+      "unrealized_eur": -12.85
     },
     {
       "id": "MCO_2026-11-02",
@@ -358,9 +358,9 @@
       "atr": 27.75,
       "trade_eur": 500.0,
       "status": "active",
-      "current_price": 486.35,
-      "unrealized_pct": -1.13,
-      "unrealized_eur": -5.67
+      "current_price": 487.56,
+      "unrealized_pct": -0.89,
+      "unrealized_eur": -4.44
     },
     {
       "id": "PPG_2026-11-02",
@@ -373,9 +373,9 @@
       "atr": 7.17,
       "trade_eur": 500.0,
       "status": "active",
-      "current_price": 123.84,
-      "unrealized_pct": 2.93,
-      "unrealized_eur": 14.67
+      "current_price": 123.97,
+      "unrealized_pct": 3.04,
+      "unrealized_eur": 15.21
     },
     {
       "id": "HD_2026-11-09",
@@ -388,9 +388,9 @@
       "atr": 20.0,
       "trade_eur": 500.0,
       "status": "active",
-      "current_price": 356.95,
-      "unrealized_pct": 4.77,
-      "unrealized_eur": 23.85
+      "current_price": 356.57,
+      "unrealized_pct": 4.66,
+      "unrealized_eur": 23.28
     },
     {
       "id": "SHW_2026-11-09",
@@ -403,9 +403,9 @@
       "atr": 21.65,
       "trade_eur": 500.0,
       "status": "active",
-      "current_price": 359.33,
-      "unrealized_pct": 5.47,
-      "unrealized_eur": 27.35
+      "current_price": 359.4,
+      "unrealized_pct": 5.49,
+      "unrealized_eur": 27.45
     },
     {
       "id": "NXPI_2026-11-16",
@@ -418,9 +418,9 @@
       "atr": 22.36,
       "trade_eur": 500.0,
       "status": "active",
-      "current_price": 265.99,
-      "unrealized_pct": -0.39,
-      "unrealized_eur": -1.97
+      "current_price": 268.6,
+      "unrealized_pct": 0.58,
+      "unrealized_eur": 2.92
     },
     {
       "id": "EOG_2026-11-16",
@@ -433,9 +433,9 @@
       "atr": 9.97,
       "trade_eur": 500.0,
       "status": "active",
-      "current_price": 155.41,
-      "unrealized_pct": -1.17,
-      "unrealized_eur": -5.85
+      "current_price": 155.03,
+      "unrealized_pct": -1.41,
+      "unrealized_eur": -7.06
     },
     {
       "id": "SO_2026-11-23",
@@ -448,9 +448,9 @@
       "atr": 3.53,
       "trade_eur": 500.0,
       "status": "active",
-      "current_price": 95.86,
-      "unrealized_pct": 1.78,
-      "unrealized_eur": 8.89
+      "current_price": 95.56,
+      "unrealized_pct": 1.47,
+      "unrealized_eur": 7.33
     },
     {
       "id": "KMB_2026-11-23",
@@ -463,9 +463,9 @@
       "atr": 5.95,
       "trade_eur": 500.0,
       "status": "active",
-      "current_price": 108.29,
-      "unrealized_pct": 1.47,
-      "unrealized_eur": 7.36
+      "current_price": 108.43,
+      "unrealized_pct": 1.6,
+      "unrealized_eur": 8.01
     },
     {
       "id": "BEI.DE_2026-11-30",
@@ -493,9 +493,9 @@
       "atr": 20.18,
       "trade_eur": 500.0,
       "status": "active",
-      "current_price": 240.79,
-      "unrealized_pct": 5.8,
-      "unrealized_eur": 29.02
+      "current_price": 241.71,
+      "unrealized_pct": 6.21,
+      "unrealized_eur": 31.06
     }
   ],
   "closed": [
@@ -1109,5 +1109,5 @@
       "days_held": 43
     }
   ],
-  "unrealized_pnl": 737.66
+  "unrealized_pnl": 749.31
 }
