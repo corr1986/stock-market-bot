@@ -13,9 +13,9 @@
       "atr": 19.63,
       "trade_eur": 500.0,
       "status": "active",
-      "current_price": 451.0,
-      "unrealized_pct": 18.08,
-      "unrealized_eur": 90.39
+      "current_price": 451.7,
+      "unrealized_pct": 18.26,
+      "unrealized_eur": 91.31
     },
     {
       "id": "AFL_2026-06-08",
@@ -478,9 +478,9 @@
       "atr": 4.58,
       "trade_eur": 500.0,
       "status": "active",
-      "current_price": 81.42,
-      "unrealized_pct": -1.26,
-      "unrealized_eur": -6.31
+      "current_price": 81.6,
+      "unrealized_pct": -1.04,
+      "unrealized_eur": -5.21
     },
     {
       "id": "TTWO_2026-11-30",
@@ -1109,5 +1109,5 @@
       "days_held": 43
     }
   ],
-  "unrealized_pnl": 620.16
+  "unrealized_pnl": 622.18
 }
