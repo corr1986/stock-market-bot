@@ -40,9 +40,9 @@
       "close_price": null,
       "pnl_pct": null,
       "pnl_eur": null,
-      "current_price": 705.3,
-      "unrealized_pct": 23.74,
-      "unrealized_eur": 181.89
+      "current_price": 702.77,
+      "unrealized_pct": 23.29,
+      "unrealized_eur": 178.48
     },
     {
       "ticker": "GILD",
@@ -187,9 +187,9 @@
       "close_price": null,
       "pnl_pct": null,
       "pnl_eur": null,
-      "current_price": 153.07,
-      "unrealized_pct": -2.66,
-      "unrealized_eur": -21.11
+      "current_price": 153.44,
+      "unrealized_pct": -2.42,
+      "unrealized_eur": -19.24
     },
     {
       "ticker": "XOM",
@@ -1265,5 +1265,5 @@
       "unrealized_eur": 21.03
     }
   ],
-  "unrealized_pnl": 1062.58
+  "unrealized_pnl": 1061.04
 }
