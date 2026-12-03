@@ -1,20 +1,20 @@
 # Portfolio Serenity — Stock Market Bot
-*Aggiornato: 02/12/2026 12:37 UTC | Hold 60gg · SL 2×ATR · Segnali @aleabitoreddit*
+*Aggiornato: 03/12/2026 16:48 UTC | Hold 60gg · SL 2×ATR · Segnali @aleabitoreddit*
 *[portfolio_serenity.json](portfolio_serenity.json)*
 
 ## Riepilogo
 | Balance | Unrealized | Equity | Realizzato | Trade chiusi | Win Rate |
 |---|---|---|---|---|---|
-| nan€ | +50€ | nan€ | +nan€ | 33 (4W/29L) | 12% |
+| nan€ | +85€ | nan€ | +nan€ | 33 (4W/29L) | 12% |
 
 ## Posizioni Aperte
 | Ticker | Entry | Qty | Prezzo att. | P&L % | P&L € | SL | Scadenza |
 |---|---|---|---|---|---|---|---|
-| **ATS** | 17.3799991607666 | 28 | 18.15 | +4.43% | +22€ | 16.03 | 2027-01-04 |
-| **GLXY** | 13.350000381469727 | 34 | 12.68 | -5.02% | -23€ | 9.58 | 2027-01-08 |
-| **AMBA** | 37.0099983215332 | 13 | 38.24 | +3.32% | +16€ | 26.94 | 2027-01-31 |
-| **DELL** | 333.7799987792969 | 1 | 353.01 | +5.76% | +19€ | 259.51 | 2027-01-31 |
-| **HPE** | 45.119998931884766 | 10 | 46.67 | +3.44% | +16€ | 37.19 | 2027-01-31 |
+| **ATS** | 17.3799991607666 | 28 | 18.235 | +4.92% | +24€ | 16.03 | 2027-01-04 |
+| **GLXY** | 13.350000381469727 | 34 | 12.16 | -8.91% | -40€ | 9.58 | 2027-01-08 |
+| **AMBA** | 37.0099983215332 | 13 | 38.13 | +3.03% | +15€ | 26.94 | 2027-01-31 |
+| **DELL** | 333.7799987792969 | 1 | 386.005 | +15.65% | +52€ | 259.51 | 2027-01-31 |
+| **HPE** | 45.119998931884766 | 10 | 48.56 | +7.62% | +34€ | 37.19 | 2027-01-31 |
 
 ## Trade Chiusi
 | Data uscita | Ticker | Entry | Uscita | P&L % | P&L € | Motivo |
