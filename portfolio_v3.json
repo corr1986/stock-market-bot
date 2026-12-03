@@ -19,9 +19,9 @@
       "close_price": null,
       "pnl_pct": null,
       "pnl_eur": null,
-      "current_price": 258.58,
-      "unrealized_pct": 23.72,
-      "unrealized_eur": 168.46
+      "current_price": 259.68,
+      "unrealized_pct": 24.25,
+      "unrealized_eur": 172.22
     },
     {
       "ticker": "TMO",
@@ -40,9 +40,9 @@
       "close_price": null,
       "pnl_pct": null,
       "pnl_eur": null,
-      "current_price": 705.03,
-      "unrealized_pct": 23.69,
-      "unrealized_eur": 181.52
+      "current_price": 705.3,
+      "unrealized_pct": 23.74,
+      "unrealized_eur": 181.89
     },
     {
       "ticker": "GILD",
@@ -61,9 +61,9 @@
       "close_price": null,
       "pnl_pct": null,
       "pnl_eur": null,
-      "current_price": 174.52,
-      "unrealized_pct": 27.56,
-      "unrealized_eur": 248.94
+      "current_price": 174.25,
+      "unrealized_pct": 27.37,
+      "unrealized_eur": 247.15
     },
     {
       "ticker": "DHR",
@@ -82,9 +82,9 @@
       "close_price": null,
       "pnl_pct": null,
       "pnl_eur": null,
-      "current_price": 230.16,
-      "unrealized_pct": 8.24,
-      "unrealized_eur": 64.46
+      "current_price": 228.75,
+      "unrealized_pct": 7.58,
+      "unrealized_eur": 59.26
     },
     {
       "ticker": "SPOT",
@@ -95,17 +95,17 @@
       "size_eur": 574.9,
       "atr_entry": 46.02,
       "initial_sl": 437.96,
-      "max_high_since_entry": 635.2050170898438,
-      "chandelier_stop": 543.1650170898438,
+      "max_high_since_entry": 636.0399780273438,
+      "chandelier_stop": 543.9999780273438,
       "setup": "Weekly +11.9%, price above SMA20/50, bullish MACD (hist >0), RSI 53.6, consumer discretionary sector in strength.",
       "entry_date": "2026-10-12",
       "close_date": null,
       "close_price": null,
       "pnl_pct": null,
       "pnl_eur": null,
-      "current_price": 633.95,
-      "unrealized_pct": 19.61,
-      "unrealized_eur": 112.76
+      "current_price": 635.11,
+      "unrealized_pct": 19.83,
+      "unrealized_eur": 114.01
     },
     {
       "ticker": "SPGI",
@@ -124,9 +124,9 @@
       "close_price": null,
       "pnl_pct": null,
       "pnl_eur": null,
-      "current_price": 468.61,
-      "unrealized_pct": 4.33,
-      "unrealized_eur": 36.89
+      "current_price": 468.16,
+      "unrealized_pct": 4.23,
+      "unrealized_eur": 36.05
     },
     {
       "ticker": "SAN.PA",
@@ -166,9 +166,9 @@
       "close_price": null,
       "pnl_pct": null,
       "pnl_eur": null,
-      "current_price": 87.79,
-      "unrealized_pct": 1.76,
-      "unrealized_eur": 20.31
+      "current_price": 87.49,
+      "unrealized_pct": 1.41,
+      "unrealized_eur": 16.28
     },
     {
       "ticker": "EOG",
@@ -187,9 +187,9 @@
       "close_price": null,
       "pnl_pct": null,
       "pnl_eur": null,
-      "current_price": 153.24,
-      "unrealized_pct": -2.55,
-      "unrealized_eur": -20.27
+      "current_price": 153.07,
+      "unrealized_pct": -2.66,
+      "unrealized_eur": -21.11
     },
     {
       "ticker": "XOM",
@@ -208,9 +208,9 @@
       "close_price": null,
       "pnl_pct": null,
       "pnl_eur": null,
-      "current_price": 162.97,
-      "unrealized_pct": -4.93,
-      "unrealized_eur": -42.22
+      "current_price": 163.07,
+      "unrealized_pct": -4.88,
+      "unrealized_eur": -41.72
     },
     {
       "ticker": "HD",
@@ -229,9 +229,9 @@
       "close_price": null,
       "pnl_pct": null,
       "pnl_eur": null,
-      "current_price": 357.57,
-      "unrealized_pct": -0.67,
-      "unrealized_eur": -6.14
+      "current_price": 356.38,
+      "unrealized_pct": -1.01,
+      "unrealized_eur": -9.15
     },
     {
       "ticker": "ABT",
@@ -250,9 +250,9 @@
       "close_price": null,
       "pnl_pct": null,
       "pnl_eur": null,
-      "current_price": 106.71,
-      "unrealized_pct": -1.45,
-      "unrealized_eur": -12.36
+      "current_price": 106.14,
+      "unrealized_pct": -1.98,
+      "unrealized_eur": -16.79
     },
     {
       "ticker": "TSLA",
@@ -271,9 +271,9 @@
       "close_price": null,
       "pnl_pct": null,
       "pnl_eur": null,
-      "current_price": 427.33,
-      "unrealized_pct": 8.64,
-      "unrealized_eur": 44.71
+      "current_price": 424.49,
+      "unrealized_pct": 7.91,
+      "unrealized_eur": 40.97
     }
   ],
   "closed": [
@@ -1265,5 +1265,5 @@
       "unrealized_eur": 21.03
     }
   ],
-  "unrealized_pnl": 1080.58
+  "unrealized_pnl": 1062.58
 }
