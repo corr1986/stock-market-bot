@@ -223,9 +223,9 @@
       "atr": 212.98,
       "trade_eur": 500.0,
       "status": "active",
-      "current_price": 3771.5,
-      "unrealized_pct": 9.99,
-      "unrealized_eur": 49.94
+      "current_price": 3790.5,
+      "unrealized_pct": 10.54,
+      "unrealized_eur": 52.71
     },
     {
       "id": "META_2026-09-14",
@@ -463,9 +463,9 @@
       "atr": 4.58,
       "trade_eur": 500.0,
       "status": "active",
-      "current_price": 81.46,
-      "unrealized_pct": -1.21,
-      "unrealized_eur": -6.06
+      "current_price": 82.42,
+      "unrealized_pct": -0.05,
+      "unrealized_eur": -0.24
     },
     {
       "id": "TTWO_2026-11-30",
@@ -1115,5 +1115,5 @@
       "days_held": 58
     }
   ],
-  "unrealized_pnl": 448.25
+  "unrealized_pnl": 456.84
 }
