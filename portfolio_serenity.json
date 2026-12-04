@@ -18,9 +18,9 @@
       "close_price": null,
       "pnl_pct": null,
       "pnl_eur": null,
-      "current_price": 18.235,
-      "unrealized_pct": 4.92,
-      "unrealized_eur": 23.94
+      "current_price": 18.31,
+      "unrealized_pct": 5.35,
+      "unrealized_eur": 26.04
     },
     {
       "ticker": "GLXY",
@@ -38,9 +38,9 @@
       "close_price": null,
       "pnl_pct": null,
       "pnl_eur": null,
-      "current_price": 12.16,
-      "unrealized_pct": -8.91,
-      "unrealized_eur": -40.46
+      "current_price": 11.78,
+      "unrealized_pct": -11.76,
+      "unrealized_eur": -53.38
     },
     {
       "ticker": "AMBA",
@@ -58,9 +58,9 @@
       "close_price": null,
       "pnl_pct": null,
       "pnl_eur": null,
-      "current_price": 38.13,
-      "unrealized_pct": 3.03,
-      "unrealized_eur": 14.56
+      "current_price": 38.18,
+      "unrealized_pct": 3.16,
+      "unrealized_eur": 15.21
     },
     {
       "ticker": "DELL",
@@ -78,9 +78,9 @@
       "close_price": null,
       "pnl_pct": null,
       "pnl_eur": null,
-      "current_price": 386.005,
-      "unrealized_pct": 15.65,
-      "unrealized_eur": 52.23
+      "current_price": 376.18,
+      "unrealized_pct": 12.7,
+      "unrealized_eur": 42.4
     },
     {
       "ticker": "HPE",
@@ -98,9 +98,9 @@
       "close_price": null,
       "pnl_pct": null,
       "pnl_eur": null,
-      "current_price": 48.56,
-      "unrealized_pct": 7.62,
-      "unrealized_eur": 34.4
+      "current_price": 48.01,
+      "unrealized_pct": 6.41,
+      "unrealized_eur": 28.9
     }
   ],
   "closed": [
@@ -799,5 +799,5 @@
     }
   ],
   "last_signal_date": "2026-11-25",
-  "unrealized_pnl": 84.67
+  "unrealized_pnl": 59.17
 }
